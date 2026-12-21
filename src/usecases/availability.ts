@@ -6,7 +6,9 @@ import ResponseHandler from "../utils/response-handler.js";
 export default class AvailabilityUsecase {
   public async list(day: string, stylistId: string) {
     const timetableMapping = timetable.map((t) => t.time);
-
+    
+    // FIX: Mesmo colocando um dia e um id de um profissional onde não deveria ter agendamentos,
+    // ainda sim aparece um horário ;-;
     const bookings = await prisma.appointment.findMany({
       select: {
         schedule: {
