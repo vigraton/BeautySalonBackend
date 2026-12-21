@@ -23,7 +23,7 @@ app.register(AppointmentRoute, { prefix: "/appointments" });
 app.register(ServiceRoute, { prefix: "/services" });
 app.register(StylistRoute, { prefix: "/stylists" });
 app.register(TimetableRoute, { prefix: "/timetable" });
-app.register(AvailabilityRoute, {prefix: "/availability"})
+app.register(AvailabilityRoute, { prefix: "/availability" });
 
 async function start() {
   try {
